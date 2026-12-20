@@ -351,3 +351,4 @@ Contact for enterprise licensing and customized automotive analytics solutions.
 ## Sales Dashboard
 ## Service Dashboard
 ## Business Insights
+## Recommendations
