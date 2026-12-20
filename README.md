@@ -350,3 +350,4 @@ Contact for enterprise licensing and customized automotive analytics solutions.
 ## Customer Sentiment
 ## Sales Dashboard
 ## Service Dashboard
+## Business Insights
